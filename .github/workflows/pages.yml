@@ -1,3 +1,4 @@
+
 name: Deploy Arete to GitHub Pages
 
 on:
@@ -33,7 +34,7 @@ jobs:
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './extracted/Arete'
+          path: './extracted/ARETE'
 
       - name: Deploy to GitHub Pages
         id: deployment
